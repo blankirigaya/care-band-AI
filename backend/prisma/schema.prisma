@@ -1,0 +1,195 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  elder
+  caregiver
+}
+
+model User {
+  id                 String              @id @default(uuid())
+  name               String
+  email              String              @unique
+  passwordHash       String
+  age                Int?
+  role               Role
+  createdAt          DateTime            @default(now())
+  caregiverProfile   Caregiver?
+  caregiverLinks     CaregiverElderLink[] @relation("CaregiverUserLinks")
+  elderLinks         CaregiverElderLink[] @relation("ElderUserLinks")
+  conversations      Conversation[]
+  messages           Message[]
+  wellnessCheckins   WellnessCheckin[]
+  wellnessInsights   WellnessInsight[]
+  caregiverNotifications CaregiverNotification[] @relation("CaregiverNotificationUser")
+  voiceSessions      VoiceSession[]
+  healthRecords      HealthRecord[]
+  voiceConversations VoiceConversation[]
+  sosEvents          SOSEvent[]
+
+  @@index([role])
+  @@map("users")
+}
+
+model Conversation {
+  id        String    @id @default(uuid())
+  userId    String
+  title     String?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages  Message[]
+  sessions  VoiceSession[]
+
+  @@index([userId, updatedAt])
+  @@map("conversations")
+}
+
+model Message {
+  id             String       @id @default(uuid())
+  userId         String
+  conversationId String
+  role           MessageRole
+  content        String
+  audioUrl       String?
+  createdAt      DateTime     @default(now())
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@index([userId, createdAt])
+  @@map("messages")
+}
+
+enum MessageRole {
+  user
+  assistant
+}
+
+model WellnessCheckin {
+  id        String   @id @default(uuid())
+  userId    String
+  prompt    String
+  response  String?
+  period    String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@map("wellness_checkins")
+}
+
+model VoiceSession {
+  id             String       @id @default(uuid())
+  userId         String
+  conversationId String
+  transcript     String
+  aiResponse     String
+  audioUrl       String?
+  createdAt      DateTime     @default(now())
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  wellnessInsight WellnessInsight?
+
+  @@index([userId, createdAt])
+  @@index([conversationId, createdAt])
+  @@map("voice_sessions")
+}
+
+model WellnessInsight {
+  id              String       @id @default(uuid())
+  userId          String
+  voiceSessionId  String       @unique
+  mood            String
+  energy          String
+  activityConcern Boolean      @default(false)
+  summary         String
+  createdAt       DateTime     @default(now())
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  voiceSession    VoiceSession @relation(fields: [voiceSessionId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@map("wellness_insights")
+}
+
+model CaregiverNotification {
+  id          String   @id @default(uuid())
+  caregiverId String
+  elderId     String
+  title       String
+  message     String
+  read        Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  caregiver   User     @relation("CaregiverNotificationUser", fields: [caregiverId], references: [id], onDelete: Cascade)
+
+  @@index([caregiverId, createdAt])
+  @@index([elderId, createdAt])
+  @@map("caregiver_notifications")
+}
+
+model Caregiver {
+  id           String   @id @default(uuid())
+  userId       String   @unique
+  name         String
+  phone        String
+  relationship String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("caregivers")
+}
+
+model CaregiverElderLink {
+  id          String   @id @default(uuid())
+  caregiverId String
+  elderId     String
+  createdAt   DateTime @default(now())
+  caregiver   User     @relation("CaregiverUserLinks", fields: [caregiverId], references: [id], onDelete: Cascade)
+  elder       User     @relation("ElderUserLinks", fields: [elderId], references: [id], onDelete: Cascade)
+
+  @@unique([caregiverId, elderId])
+  @@index([elderId])
+  @@map("caregiver_elder_links")
+}
+
+model HealthRecord {
+  id           String   @id @default(uuid())
+  userId       String
+  heartRate    Int
+  steps        Int
+  sleepHours   Float
+  batteryLevel Int
+  timestamp    DateTime @default(now())
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, timestamp])
+  @@map("health_records")
+}
+
+model VoiceConversation {
+  id         String   @id @default(uuid())
+  userId     String
+  transcript String
+  aiResponse String
+  timestamp  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, timestamp])
+  @@map("voice_conversations")
+}
+
+model SOSEvent {
+  id        String   @id @default(uuid())
+  userId    String
+  message   String
+  timestamp DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, timestamp])
+  @@map("sos_events")
+}

@@ -1,0 +1,212 @@
+
+> swasthya-setu@1.0.0 start
+> react-native start --host 127.0.0.1
+
+info Welcome to React Native v0.73
+info Starting dev server on port 8081...
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+                Welcome to Metro v0.80.12
+              Fast - Scalable - Integrated
+
+
+info React Native v0.85.3 is now available (your project is running on v0.73.11).
+info Changelog: https://github.com/facebook/react-native/releases/tag/v0.85.3
+info Diff: https://react-native-community.github.io/upgrade-helper/?from=0.85.3
+info For more info, check out "https://reactnative.dev/docs/upgrading?os=windows".
+info Dev server ready
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+transform[stderr]: Missing transform.routerRoot option in Metro bundling request, falling back to `app` as routes directory.
+ BUNDLE  ./index.js 
+
+ LOG  Running "SwasthyaSetuMobile" with {"rootTag":11}
+ ERROR  ReferenceError: Property 'e' doesn't exist
+
+This error is located at:
+    in MaterialCommunityIcons (at MaterialCommunityIcon.tsx:95)
+    in Icon (at Button.tsx:361)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:360)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:358)
+    in RCTView (at View.js:116)
+    in View (at Pressable.js:339)
+    in Pressable (created by Pressable)
+    in TouchableRipple (at Button.tsx:338)
+    in RCTView (at View.js:116)
+    in View (at createAnimatedComponent.js:54)
+    in Unknown (at Surface.tsx:339)
+    in Unknown (at Button.tsx:323)
+    in Button (at ElderCompanionScreen.tsx:52)
+    in RCTView (at View.js:116)
+    in View (at ScrollView.js:1732)
+    in RCTScrollView (at ScrollView.js:1855)
+    in ScrollView (at ScrollView.js:1925)
+    in ScrollView (at Screen.tsx:15)
+    in RCTView (at View.js:116)
+    in View (at Screen.tsx:14)
+    in Screen (at ElderCompanionScreen.tsx:19)
+    in ElderCompanionScreen (at BottomTabShell.tsx:32)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:60)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:59)
+    in BottomTabShell (at app/index.tsx:28)
+    in RootRoute (at renderApplication.js:57)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:127)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:155)
+    in AppContainer (at renderApplication.js:50)
+    in SwasthyaSetuMobile(RootComponent) (at renderApplication.js:67), js engine: hermes
+ ERROR  ReferenceError: Property 'e' doesn't exist
+
+This error is located at:
+    in MaterialCommunityIcons (at MaterialCommunityIcon.tsx:95)
+    in Icon (at Button.tsx:361)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:360)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:358)
+    in RCTView (at View.js:116)
+    in View (at Pressable.js:339)
+    in Pressable (created by Pressable)
+    in TouchableRipple (at Button.tsx:338)
+    in RCTView (at View.js:116)
+    in View (at createAnimatedComponent.js:54)
+    in Unknown (at Surface.tsx:339)
+    in Unknown (at Button.tsx:323)
+    in Button (at ElderCompanionScreen.tsx:52)
+    in RCTView (at View.js:116)
+    in View (at ScrollView.js:1732)
+    in RCTScrollView (at ScrollView.js:1855)
+    in ScrollView (at ScrollView.js:1925)
+    in ScrollView (at Screen.tsx:15)
+    in RCTView (at View.js:116)
+    in View (at Screen.tsx:14)
+    in Screen (at ElderCompanionScreen.tsx:19)
+    in ElderCompanionScreen (at BottomTabShell.tsx:32)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:60)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:59)
+    in BottomTabShell (at app/index.tsx:28)
+    in RootRoute (at renderApplication.js:57)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:127)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:155)
+    in AppContainer (at renderApplication.js:50)
+    in SwasthyaSetuMobile(RootComponent) (at renderApplication.js:67), js engine: hermes
+ BUNDLE  ./index.js 
+
+ LOG  Running "SwasthyaSetuMobile" with {"rootTag":11}
+ ERROR  ReferenceError: Property 'e' doesn't exist
+
+This error is located at:
+    in MaterialCommunityIcons (at MaterialCommunityIcon.tsx:95)
+    in Icon (at Button.tsx:361)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:360)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:358)
+    in RCTView (at View.js:116)
+    in View (at Pressable.js:339)
+    in Pressable (created by Pressable)
+    in TouchableRipple (at Button.tsx:338)
+    in RCTView (at View.js:116)
+    in View (at createAnimatedComponent.js:54)
+    in Unknown (at Surface.tsx:339)
+    in Unknown (at Button.tsx:323)
+    in Button (at ElderCompanionScreen.tsx:52)
+    in RCTView (at View.js:116)
+    in View (at ScrollView.js:1732)
+    in RCTScrollView (at ScrollView.js:1855)
+    in ScrollView (at ScrollView.js:1925)
+    in ScrollView (at Screen.tsx:15)
+    in RCTView (at View.js:116)
+    in View (at Screen.tsx:14)
+    in Screen (at ElderCompanionScreen.tsx:19)
+    in ElderCompanionScreen (at BottomTabShell.tsx:32)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:60)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:59)
+    in BottomTabShell (at app/index.tsx:28)
+    in RootRoute (at renderApplication.js:57)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:127)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:155)
+    in AppContainer (at renderApplication.js:50)
+    in SwasthyaSetuMobile(RootComponent) (at renderApplication.js:67), js engine: hermes
+ ERROR  ReferenceError: Property 'e' doesn't exist
+
+This error is located at:
+    in MaterialCommunityIcons (at MaterialCommunityIcon.tsx:95)
+    in Icon (at Button.tsx:361)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:360)
+    in RCTView (at View.js:116)
+    in View (at Button.tsx:358)
+    in RCTView (at View.js:116)
+    in View (at Pressable.js:339)
+    in Pressable (created by Pressable)
+    in TouchableRipple (at Button.tsx:338)
+    in RCTView (at View.js:116)
+    in View (at createAnimatedComponent.js:54)
+    in Unknown (at Surface.tsx:339)
+    in Unknown (at Button.tsx:323)
+    in Button (at ElderCompanionScreen.tsx:52)
+    in RCTView (at View.js:116)
+    in View (at ScrollView.js:1732)
+    in RCTScrollView (at ScrollView.js:1855)
+    in ScrollView (at ScrollView.js:1925)
+    in ScrollView (at Screen.tsx:15)
+    in RCTView (at View.js:116)
+    in View (at Screen.tsx:14)
+    in Screen (at ElderCompanionScreen.tsx:19)
+    in ElderCompanionScreen (at BottomTabShell.tsx:32)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:60)
+    in RCTView (at View.js:116)
+    in View (at BottomTabShell.tsx:59)
+    in BottomTabShell (at app/index.tsx:28)
+    in RootRoute (at renderApplication.js:57)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:127)
+    in RCTView (at View.js:116)
+    in View (at AppContainer.js:155)
+    in AppContainer (at renderApplication.js:50)
+    in SwasthyaSetuMobile(RootComponent) (at renderApplication.js:67), js engine: hermes
+ BUNDLE  ./index.js 
+
+ LOG  Running "SwasthyaSetuMobile" with {"rootTag":21}

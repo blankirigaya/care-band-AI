@@ -1,0 +1,41 @@
+{
+  "name": "swasthya-setu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "typecheck": "tsc --noEmit",
+    "bundle:android": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output mobile/src/main/assets/index.android.bundle --assets-dest mobile/src/main/res"
+  },
+  "dependencies": {
+    "@expo/metro-config": "^0.17.8",
+    "@react-navigation/native": "^6.1.17",
+    "@types/react": "~18.2.45",
+    "@types/react-native": "^0.73.0",
+    "expo": "~50.0.21",
+    "expo-av": "~13.10.6",
+    "expo-router": "~3.4.10",
+    "react": "18.2.0",
+    "react-native": "0.73.11",
+    "react-native-gifted-charts": "^1.4.58",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-paper": "^5.12.5",
+    "react-native-reanimated": "~3.6.2",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-screens": "~3.29.0",
+    "react-native-svg": "^15.0.0",
+    "socket.io-client": "^4.8.3",
+    "typescript": "^5.3.3",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "12.3.7",
+    "@react-native-community/cli-platform-android": "12.3.7",
+    "@react-native/metro-config": "0.73.5",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "metro-react-native-babel-preset": "0.77.0"
+  }
+}

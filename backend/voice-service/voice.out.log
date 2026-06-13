@@ -1,0 +1,83 @@
+ > tts_models/multilingual/multi-dataset/xtts_v2 is already downloaded.
+ > Using model: xtts
+INFO:     127.0.0.1:62275 - "GET /health HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello, this is Asha.']
+ > Processing time: 3.912424325942993
+ > Real-time factor: 1.8509473993100538
+INFO:     127.0.0.1:62275 - "POST /generate HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+["I'm sorry you're feeling tired today.", 'Please rest a little, sip some water, and tell your caregiver if you feel worse.']
+ > Processing time: 11.751424789428711
+ > Real-time factor: 1.225218057794783
+INFO:     127.0.0.1:61344 - "POST /generate HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+["I'm sorry you're feeling tired today.", 'Please rest a little, sip some water, and tell your caregiver if you feel worse.']
+ > Processing time: 11.151922225952148
+ > Real-time factor: 1.2408156642693609
+INFO:     127.0.0.1:54605 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:49774 - "GET /generated/b4701626-7a5c-414d-9c93-283e60a0ecd7.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:56002 - "GET /generated/b4701626-7a5c-414d-9c93-283e60a0ecd7.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['That sounds like a lovely idea,']
+ > Processing time: 4.881238222122192
+ > Real-time factor: 1.586172229394517
+INFO:     127.0.0.1:49279 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:40924 - "GET /generated/12a543f2-0d41-420d-af95-9c89359932e9.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:33960 - "GET /generated/12a543f2-0d41-420d-af95-9c89359932e9.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello there!', "It's good"]
+ > Processing time: 3.8683724403381348
+ > Real-time factor: 1.3704629227097667
+INFO:     127.0.0.1:56216 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:60382 - "GET /generated/f5379355-943f-41d2-828b-c22cc52fce8b.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:60524 - "GET /generated/f5379355-943f-41d2-828b-c22cc52fce8b.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello there!', "It's lovely to"]
+ > Processing time: 4.346263408660889
+ > Real-time factor: 1.3083648449237193
+INFO:     127.0.0.1:52119 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:54214 - "GET /generated/ea9e1098-6741-4061-bf4d-cd2773433354.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:41832 - "GET /generated/ea9e1098-6741-4061-bf4d-cd2773433354.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello there!', 'That sounds like a wonderful']
+ > Processing time: 4.448560953140259
+ > Real-time factor: 1.2082524760635434
+INFO:     127.0.0.1:52138 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:60192 - "GET /generated/e86baeb8-7cb3-4db0-97be-165fa9397fef.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:40768 - "GET /generated/e86baeb8-7cb3-4db0-97be-165fa9397fef.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello there!', "My name is Asha, and I'm here to be your wellness companion.", "It's lovely to connect with you today."]
+ > Processing time: 20.665324687957764
+ > Real-time factor: 1.2595374192026798
+INFO:     127.0.0.1:64349 - "POST /generate HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+["That's a very thoughtful point about"]
+INFO:     10.40.120.146:58130 - "GET /generated/3fbb53a6-cfbd-4a89-90b5-898689c6396b.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:58444 - "GET /generated/3fbb53a6-cfbd-4a89-90b5-898689c6396b.wav HTTP/1.1" 200 OK
+ > Processing time: 9.260434627532959
+ > Real-time factor: 1.238431486760685
+INFO:     127.0.0.1:64349 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:55654 - "GET /generated/fb4faf20-4909-47bb-b2ae-72ef9fe3a89b.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:33802 - "GET /generated/fb4faf20-4909-47bb-b2ae-72ef9fe3a89b.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello again!', "It's"]
+ > Processing time: 6.274973154067993
+ > Real-time factor: 1.2713462772640332
+INFO:     127.0.0.1:53195 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:48672 - "GET /generated/5b2bc7fb-bbbe-4bc6-a5ff-f519ae02ac79.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:55052 - "GET /generated/5b2bc7fb-bbbe-4bc6-a5ff-f519ae02ac79.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+['Hello!', 'How are you doing today?']
+ > Processing time: 34.66826105117798
+ > Real-time factor: 6.2980750410169595
+INFO:     127.0.0.1:54114 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:55708 - "GET /generated/6cededdd-894a-499c-89cb-f6456b895202.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:44872 - "GET /generated/6cededdd-894a-499c-89cb-f6456b895202.wav HTTP/1.1" 200 OK
+ > Text splitted to sentences.
+["I'm sorry to hear you're feeling this way.", 'It might be a good idea to rest and stay hydrated, but please consider reaching out to a healthcare professional for advice.', "Have you been able to contact anyone about how you're feeling?"]
+ > Processing time: 23.574738025665283
+ > Real-time factor: 1.265786256345501
+INFO:     127.0.0.1:58686 - "POST /generate HTTP/1.1" 200 OK
+INFO:     10.40.120.146:41664 - "GET /generated/67476ba5-e381-4bb0-a829-91a7090fe06e.wav HTTP/1.1" 200 OK
+INFO:     10.40.120.180:55230 - "GET /generated/67476ba5-e381-4bb0-a829-91a7090fe06e.wav HTTP/1.1" 200 OK
